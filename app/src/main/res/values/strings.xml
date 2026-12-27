@@ -1,0 +1,78 @@
+<resources>
+    <string name="app_name">Yeemlesh Ludo</string>
+
+    <!-- Navigation & Actions -->
+    <string name="cd_back">Back</string>
+    <string name="cd_restart">Restart game</string>
+    <string name="cd_sound_on">Sound and haptics on</string>
+    <string name="cd_sound_off">Sound and haptics off</string>
+    <string name="cd_rules">Game rules</string>
+    <string name="cd_hero_banner">Overhead view of a wooden Ludo board with colorful tokens and dice</string>
+    <string name="cd_ludo_board">Ludo game board</string>
+    <string name="cd_dice">Dice showing %1$d</string>
+    <string name="cd_trophy">Winner trophy</string>
+    <string name="cd_close">Close</string>
+
+    <!-- Setup Screen -->
+    <string name="setup_tagline">Classic Tabletop</string>
+    <string name="setup_subtitle">Pass the phone or play against smart bots</string>
+    <string name="setup_mode_label">Game Mode</string>
+    <string name="mode_pass_play">Pass &amp; Play</string>
+    <string name="mode_vs_bot">vs Computer</string>
+    <string name="setup_players_label">Players</string>
+    <string name="players_count">%1$d Players</string>
+    <string name="setup_seats_label">Tap a seat to toggle Human / Bot</string>
+    <string name="role_you">You</string>
+    <string name="role_human">Human</string>
+    <string name="role_bot">Bot</string>
+    <string name="action_play">Play Now</string>
+    <string name="action_rules">Rules</string>
+
+    <!-- Player Colors -->
+    <string name="color_red">Red</string>
+    <string name="color_green">Green</string>
+    <string name="color_yellow">Yellow</string>
+    <string name="color_blue">Blue</string>
+
+    <!-- Gameplay -->
+    <string name="tap_to_roll">TAP TO ROLL</string>
+    <string name="rolling">ROLLING…</string>
+    <string name="bot_thinking">BOT TURN</string>
+    <string name="choose_token">MOVE A TOKEN</string>
+    <string name="status_roll_prompt">Roll the die</string>
+    <string name="status_choose_token">Tap a glowing token to move %1$d</string>
+    <string name="status_no_moves">No moves available</string>
+    <string name="status_three_sixes">Three 6s in a row — turn skipped!</string>
+    <string name="status_bonus_six">Rolled a 6 — roll again!</string>
+    <string name="status_captured">Captured! Bonus roll!</string>
+    <string name="status_reached_home">Home! Bonus roll!</string>
+    <string name="status_player_finished">%1$s finished #%2$d!</string>
+    <string name="tokens_home_progress">%1$d/4 Home</string>
+    <string name="rank_label">#%1$d</string>
+
+    <!-- Dialogs -->
+    <string name="rules_title">How to Play</string>
+    <string name="rules_point_1">Roll a 6 to bring a token out of your corner yard onto the start square.</string>
+    <string name="rules_point_2">Rolling a 6 gives you another turn. Three 6s in a row skips your turn.</string>
+    <string name="rules_point_3">Land on an opponent token outside a star square to send it back home and earn a bonus roll.</string>
+    <string name="rules_point_4">Star squares and colored start squares are safe zones where tokens cannot be captured.</string>
+    <string name="rules_point_5">Move all 4 tokens around the board and into the center triangle by exact roll to win!</string>
+    <string name="action_got_it">Got it</string>
+
+    <string name="exit_dialog_title">Leave match?</string>
+    <string name="exit_dialog_message">Your current game progress will be cleared.</string>
+    <string name="restart_dialog_title">Restart match?</string>
+    <string name="restart_dialog_message">All tokens will return to their starting yards.</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_leave">Leave</string>
+    <string name="action_restart">Restart</string>
+
+    <!-- Winner -->
+    <string name="winner_title">%1$s Wins!</string>
+    <string name="winner_subtitle">All 4 tokens reached home</string>
+    <string name="winner_standings">Standings</string>
+    <string name="action_play_again">Play Again</string>
+    <string name="action_keep_playing">Keep Playing</string>
+    <string name="action_home">Home</string>
+    <string name="still_playing">Playing</string>
+</resources>

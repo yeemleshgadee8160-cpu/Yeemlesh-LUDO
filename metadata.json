@@ -1,0 +1,6 @@
+{
+  "name": "Yeemlesh Ludo",
+  "description": "Yeemlesh Ludo is a classic tabletop board game for pass-and-play or solo matches against smart bots.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
